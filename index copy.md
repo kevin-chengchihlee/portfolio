@@ -50,7 +50,7 @@ Real-Time System|Automotive|HiL|<br>
 ---
 - ## CANFD Tranceiver Module:  
 **CANFD Tranceiver Module with TCAN1042 and STM32.**<br>  
-C|STM32|CANFD|Time Quantum|PCB<br>  
+C|STM32|CANFD|Time Quantum|PCB|KiCAD<br>
   [🗂️Repository](https://github.com/kevin-chengchihlee/STM32_CANFD/tree/master)  [⚙️To be updated...](-)<br>  
   
 **Hardware Design**  
@@ -88,7 +88,8 @@ Demonstrated stable performance under real bus conditions
 ![Schematics](assets\proj_canfd\doc\canfd_module_img.png)
 ![Working Prototype](assets\proj_canfd\doc\canfd_3.jpeg)
 ![Working Prototype](assets\proj_canfd\doc\canfd_4.jpeg)  
-![Working Prototype](assets\proj_canfd\doc\canfd_4.jpeg)  
+![PCB Design](assets/proj_canfd/doc/canfd_5.png)<br>
+![PCB CAD](assets/proj_canfd/doc/canfd_6.png)
 
 ---
 - ## Analog Devices MAX32660 with I²S MEMS Microphone
